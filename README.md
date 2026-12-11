@@ -14,9 +14,6 @@ Complete attendance + salary management system for **Memoraa Photography Studio*
 
 ## Default Admin Login
 
-- **Mobile**: `9324029311`
-- **Password**: `Ajay@9311`
-
 > Change the password after first login.
 
 ## Setup for Local Development
