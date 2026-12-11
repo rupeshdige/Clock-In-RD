@@ -162,6 +162,14 @@ def init_db():
             print("✅ Default admin created: 9324029311 / Ajay@9311")
 
 
+# Run on every cold start (Vercel never executes the __main__ block below),
+# so the tables and the default admin always exist.
+try:
+    init_db()
+except Exception as e:
+    print("init_db skipped:", e)
+
+
 # ---------- Auth Routes ----------
 @app.route('/')
 def index():
